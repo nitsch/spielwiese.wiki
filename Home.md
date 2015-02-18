@@ -1,4 +1,4 @@
-Welcome to the spielwiese wiki!
+Welcome to the modest wiki!
 
-There really is nothing interesting to find here at the moment.
+All you find here is the truth to everything and all the answers to every question.
 
